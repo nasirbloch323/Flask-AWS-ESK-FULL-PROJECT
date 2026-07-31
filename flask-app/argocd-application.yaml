@@ -13,10 +13,10 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/nasirbloch323/Flask-Todo-App-Deployment-using-Kubernetes-Helm-Argo-CD-Argo-CD-Image-Updater.git
+    repoURL: https://github.com/nasirbloch323/Flask-AWS-EKS-FULL-PROJECT.git
     path: flask-app
     targetRevision: main
-   helm:
+    helm:
       valueFiles:
         - values.yaml
   destination:
