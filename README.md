@@ -282,7 +282,7 @@ Creates a **Self-Managed Node Group** — nodes run via a Launch Configuration/A
 
 ### Step 7: Clone Repo and Install Helm
 
-**Application repo:** https://github.com/Umair1012/flask-todo-app
+**Application repo:** https://github.com/nasirbloch323/Flask-AWS-ESK-FULL-PROJECT.git
 
 ```bash
 # Install Helm
@@ -290,7 +290,7 @@ curl https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash
 helm version
 
 # Clone the Helm/Argo CD repo (use your own repository)
-git clone https://github.com/Umair1012/helm-argocd-imageupdater
+git clone https://github.com/nasirbloch323/Flask-AWS-EKS-FULL-PROJECT.git
 
 helm create flask-app
 helm install flask-app . --namespace dev --create-namespace
@@ -384,7 +384,7 @@ metadata:
   name: flask-todo
   namespace: argocd
   annotations:
-    argocd-image-updater.argoproj.io/image-list: "flask-todo=misacademy/flask-todo"
+    argocd-image-updater.argoproj.io/image-list: "flask-todo=nasirbloch323/flask-todo"
     argocd-image-updater.argoproj.io/flask-todo.update-strategy: "semver"
     argocd-image-updater.argoproj.io/flask-todo.allow-tags: "regexp:^v?\\d+\\.\\d+\\.\\d+$"
     argocd-image-updater.argoproj.io/write-back-method: git
@@ -392,7 +392,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/umair1012/flask-todo-argo.git
+    repoURL: https://github.com/nasirbloch323/Flask-AWS-ESK-FULL-PROJECT.git
     path: .
     targetRevision: main
     helm:
@@ -433,7 +433,7 @@ kubectl -n argocd create secret generic github-creds \
 **Add the repo to Argo CD with credentials:**
 
 ```bash
-argocd repo add https://github.com/umair1012/flask-todo-argo.git \
+argocd repo add https://github.com/nasirbloch323/flask-todo-argo.git \
   --username <your-username> --password <your-personal-access-token>
 ```
 
