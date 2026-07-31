@@ -9,13 +9,13 @@ metadata:
     argocd-image-updater.argoproj.io/flask-todo.update-strategy: "semver"
     argocd-image-updater.argoproj.io/flask-todo.allow-tags: "regexp:^v?\\d+\\.\\d+\\.\\d+$"
     argocd-image-updater.argoproj.io/write-back-method: git
-    argocd-image-updater.argoproj.io/git-branch: argocd
+    argocd-image-updater.argoproj.io/git-branch: main
 spec:
   project: default
   source:
     repoURL: https://github.com/nasirbloch323/Flask-Todo-App-Deployment-using-Kubernetes-Helm-Argo-CD-Argo-CD-Image-Updater.git
     path: flask-app
-    targetRevision: argocd
+    targetRevision: main
    helm:
       valueFiles:
         - values.yaml
