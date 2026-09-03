@@ -28,7 +28,7 @@ By the end, you'll have a complete automated pipeline from code commit to produc
 
 ---
 
-## 🏢 Industry Use Case (DevOps Engineer Role)
+# 🏢 Industry Use Case (DevOps Engineer Role)
 
 In a production environment, DevOps engineers build CI/CD pipelines where:
 
